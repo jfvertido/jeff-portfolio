@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "firecrawl@claude-plugins-official": true,
+    "playground@claude-plugins-official": true
+  }
+}
